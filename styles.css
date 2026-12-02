@@ -180,3 +180,51 @@ img.off{opacity:0}
 .event-media{overflow:hidden;min-height:0;position:relative}
 .event-media>*{position:absolute;inset:0}
 .vthumb video{position:absolute;inset:0}
+
+/* ---------- Panamericano (paleta oficial do Manual de Marca PANAM 2027) ---------- */
+.panam{--pn:#060B16;--pn2:#0D1A32;--pg:#C9A45C;--pc:#F3EFE6;position:relative;overflow:hidden;isolation:isolate;background:var(--pn);color:var(--pc);border-block:1px solid rgba(201,164,92,.25);padding:clamp(72px,9vw,120px) max(5vw,16px)}
+.panam-bg{position:absolute;inset:0;z-index:-1}
+.panam-bg img{width:100%;height:640px;object-fit:cover;opacity:.5}
+.panam-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,11,22,.4) 0,rgba(13,26,50,.85) 380px,var(--pn) 630px)}
+.panam-in{max-width:1100px}
+.panam-head{text-align:center;max-width:880px;margin:0 auto}
+.panam-kick{font:700 14px/1.4 Barlow,sans-serif;text-transform:uppercase;letter-spacing:.3em;color:var(--pg);margin:0}
+.panam-logo{width:100%;max-width:640px;height:auto;margin:30px auto 0}
+.panam-ed{font:700 clamp(20px,2.4vw,26px) Barlow,sans-serif;text-transform:uppercase;letter-spacing:.2em;margin:22px 0 0}
+.panam-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 32px;margin:18px 0 0;color:rgba(243,239,230,.85)}
+.panam-meta span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--pg);margin-right:10px;vertical-align:middle}
+.panam-lead{margin:28px auto 0;max-width:760px;font-size:clamp(16px,1.5vw,18px);color:rgba(243,239,230,.82)}
+.panam-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;max-width:880px;margin:52px auto 0;background:rgba(201,164,92,.25);border:1px solid rgba(201,164,92,.25);border-radius:18px;overflow:hidden}
+.panam-stats div{background:rgba(13,26,50,.92);padding:22px 10px;text-align:center;display:flex;flex-direction:column-reverse}
+.panam-stats dd{margin:0;font:800 48px/1 "Barlow Condensed",sans-serif;color:var(--pg)}
+.panam-stats dt{margin-top:6px;font:700 12px Barlow,sans-serif;text-transform:uppercase;letter-spacing:.25em;color:rgba(243,239,230,.75)}
+@media(max-width:600px){.panam-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.panam h3{font:700 14px Barlow,sans-serif;text-transform:uppercase;letter-spacing:.3em;color:var(--pg);margin:0 0 20px}
+.panam-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:60px}
+@media(max-width:860px){.panam-two{grid-template-columns:minmax(0,1fr)}}
+.panam-prog{list-style:none;margin:0;padding:0;border:1px solid rgba(243,239,230,.1);border-radius:18px;background:rgba(13,26,50,.6)}
+.panam-prog li{display:flex;gap:18px;padding:16px 20px;border-top:1px solid rgba(243,239,230,.1)}
+.panam-prog li:first-child{border-top:0}
+.panam-prog span{flex:none;width:62px;font:700 14px ui-monospace,Menlo,monospace;color:var(--pg);padding-top:2px}
+.panam-fr{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.panam-fr li{border:1px solid rgba(201,164,92,.3);background:rgba(13,26,50,.6);border-radius:12px;padding:14px 10px;text-align:center;font-weight:600}
+.panam-forum{margin-top:18px;border:1px solid rgba(243,239,230,.1);background:rgba(13,26,50,.6);border-radius:18px;padding:18px 20px}
+.panam-forum b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.2em;color:var(--pg)}
+.panam-forum p{margin:6px 0 0;color:rgba(243,239,230,.8)}
+.panam-c{text-align:center;margin:76px 0 6px!important}
+.panam-sub{text-align:center;color:rgba(243,239,230,.7);margin:0 auto 34px}
+.panam-nat{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:860px){.panam-nat{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.panam-nat a{display:block;text-decoration:none;border:1px solid rgba(243,239,230,.1);border-radius:18px;overflow:hidden;background:var(--pn2);transition:border-color .2s}
+.panam-nat a:hover{border-color:rgba(201,164,92,.6)}
+.panam-nat img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .5s}
+.panam-nat a:hover img{transform:scale(1.03)}
+.panam-nat span{display:block;padding:14px 16px}
+.panam-nat b{display:block;text-transform:uppercase;letter-spacing:.06em;font-weight:800}
+.panam-nat small{display:block;margin-top:4px;font-size:13px;color:rgba(243,239,230,.65)}
+.panam-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:880px;margin:60px auto 0}
+@media(max-width:700px){.panam-links{grid-template-columns:minmax(0,1fr)}}
+.panam-links a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:14px 18px;border:1px solid rgba(201,164,92,.5);border-radius:12px;background:rgba(6,11,22,.6);text-decoration:none;font-weight:600;transition:background .2s,color .2s}
+.panam-links a:hover{background:var(--pg);color:var(--pn)}
+.panam-tags{text-align:center;margin:28px 0 0;font:13px ui-monospace,Menlo,monospace;letter-spacing:.05em;color:rgba(243,239,230,.55)}
+.panam-cred{width:100%;max-width:1000px;height:auto;margin:44px auto 0;border:1px solid rgba(243,239,230,.1);border-radius:18px}
